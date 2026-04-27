@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Todo</h1>
+
+  <div class="row">
+    <input id="input" type="text" placeholder="New task" />
+    <button id="addBtn">Add</button>
+  </div>
+
+  <div class="row">
+    <input id="searchInput" type="text" placeholder="Search" />
+    <button id="clearSearchBtn">Clear search</button>
+
+    <select id="filterSelect">
+      <option value="all">All</option>
+      <option value="active">Active</option>
+      <option value="done">Done</option>
+    </select>
+
+    <select id="sortSelect">
+      <option value="title-asc">A-Z</option>
+      <option value="title-desc">Z-A</option>
+    </select>
+  </div>
+
+  <button id="clearCompletedBtn">Clear completed</button>
+
+  <ul id="list"></ul>
+  <div id="stats"></div>
+
+
+  <h2>Users</h2>
+  <button id="loadBtn">Load users</button>
+  <input id="searchUsersInput" placeholder="Search users" />
+  <ul id="usersList"></ul>
+
+    <script src="app.js"></script>
+</body>
+</html>
